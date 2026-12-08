@@ -6,6 +6,10 @@ Whisperly is a mobile app that transcribes your voice recordings using OpenAI Wh
 
 > *Record → Transcribe → Format → Copy. That simple.*
 
+<a href="https://x.com/aldrinjenson/status/1923577745092599939"><img src="docs/demo.gif" alt="Recording a voice note, getting the transcript, then reformatting it with AI" width="280"></a>
+
+▶ **[Full demo on X](https://x.com/aldrinjenson/status/1923577745092599939)** (May 2025): *"One cup of coffee, three prompts, and I built the voice-to-text app I always wanted."*
+
 ---
 
 ## ✨ Features
